@@ -1,0 +1,27 @@
+Unlimited-SVG Pure-C++17 Dual-Backend Inference Engine (MI50 gfx906 HIP & Blackhole P150A TT-Metalium)
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 bespoke ontology (the kitchen)
+
+Licensed under the Apache License, Version 2.0 (the "License").
+
+Upstream Model & Reference Attribution (MIT License):
+  This software loads and executes weights, configuration, and tokenizer assets
+  from baidu/Unlimited-SVG (https://huggingface.co/baidu/Unlimited-SVG and
+  https://github.com/baidu/Unlimited-SVG):
+    Copyright (c) 2026 Baidu
+    Licensed under the MIT License.
+
+Co-authorship Attribution:
+  Pure-C++17/C++20 dual-backend architecture (gfx906 HIP zero-scratch kernels,
+  Tenstorrent Blackhole P150A 1x2 TP2 FABRIC_1D Tensix L1 SRAM backend, lossless
+  M=8 SVG-grammar + suffix speculative decoder, WHT128-HLUT4 mode, :8054 studio,
+  quantitative rasterized PSNR/SSIM benchmark, and 10-layer Zero-PII verifier)
+  co-authored by bespoke ontology (the kitchen) and Google DeepMind / Gemini
+  (Gemini Carbon & Gemini Neon) & Antigravity.
+
+Modification Notice (Apache License, Version 2.0, Section 4(b)):
+  The entire runtime, vision encoder (SAM ViT-B + 16x Conv2d + CLIP-L/14 +
+  MlpProjector), 12-layer DeepSeek-V2 non-MLA MHA+MoE decoder, BPE tokenizer,
+  image preprocessor, speculative SVG drafter, HTTP/SSE server, and silicon
+  verification suite are implemented from scratch in pure C++17 / gfx906 HIP /
+  Blackhole C++20 with zero Python files.

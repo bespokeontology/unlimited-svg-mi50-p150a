@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark results, please cite this repository alongside Baidu's upstream Unlimited-SVG release."
+title: "unlimited-svg-mi50-p150a: Dual-Backend Pure-C++17/C++20 gfx906 HIP & Tenstorrent Blackhole P150A Tensix L1 SRAM Engine for baidu/Unlimited-SVG"
+type: software
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-01"
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "Google DeepMind / Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+repository-code: "https://github.com/bespokeontology/unlimited-svg-mi50-p150a"
+keywords:
+  - "unlimited-svg"
+  - "image-to-svg"
+  - "tenstorrent-blackhole-p150a"
+  - "tt-metalium"
+  - "tensix-l1-sram"
+  - "amd-instinct-mi50"
+  - "gfx906"
+  - "wht128-hlut4"
+  - "speculative-decoding"
+  - "pure-cpp17"
+references:
+  - type: software
+    title: "Unlimited-SVG: Open-Source Image-to-SVG Multimodal MoE Model (3.34B / ~0.5B Active)"
+    authors:
+      - name: "Baidu"
+    license: MIT
+    url: "https://huggingface.co/baidu/Unlimited-SVG"
+    repository-code: "https://github.com/baidu/Unlimited-SVG"

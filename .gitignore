@@ -1,0 +1,10 @@
+weights/
+bin/
+build/
+logs/
+release_github_staging/
+*.o
+*.s
+*.tmp
+*.out
+generated/
